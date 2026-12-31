@@ -502,6 +502,38 @@ p {
   color: #1b2421;
 }
 
+.legal-page h1 {
+  font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+}
+
+.legal-doc {
+  max-width: 46rem;
+}
+
+.legal-doc h2 {
+  font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+  margin-top: 2rem;
+}
+
+.legal-doc a {
+  color: var(--forest);
+  text-underline-offset: 0.15em;
+}
+
+.legal-doc ul {
+  margin: 0 0 1rem;
+  padding-left: 1.2rem;
+}
+
+.legal-doc li {
+  margin-bottom: 0.35rem;
+}
+
+.legal-meta {
+  color: var(--muted);
+  font-weight: 500;
+}
+
 .site-footer {
   background: #142c27;
   color: #efe8da;
